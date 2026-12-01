@@ -489,8 +489,8 @@ Kraken2 is not required for the core CjejuniTyper workflow. A standalone Kraken2
 If you use this tool, please cite:
 
 Jurić D. et al.
-*In silico typing and genomic characterisation of Campylobacter jejuni from whole-genome sequencing data.*
-(Manuscript in preparation)
+*CjejuniTyper: integrated in silico typing of Campylobacter jejuni capsule and lipooligosaccharide loci with GBS-associated genomic profiling*
+https://doi.org/10.3389/fmicb.2026.1943123
 
 ---
 
